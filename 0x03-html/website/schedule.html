@@ -6,27 +6,29 @@
 
     <meta
       name="description"
-      content="View the CodeEthiopia Hackathon schedule, event data, media and developer activities in Jimma, Ethiopia."
+      content="View the CodeEthiopia Hackathon schedule, media and developer activities in Jimma, Ethiopia."
     />
 
     <title>Schedule | CodeEthiopia Hackathon</title>
   </head>
 
-  <body>
+  <body id="top">
+    <a href="#main-content">Skip to main content</a>
+
     <header>
       <h1>CodeEthiopia Hackathon Schedule</h1>
 
       <nav aria-label="Main navigation">
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="schedule.html">Schedule</a></li>
-          <li><a href="register.html">Register</a></li>
+          <li><a href="index.html">Return to the event home page</a></li>
+          <li><a href="about.html">About the hackathon</a></li>
+          <li><a href="schedule.html">View the event schedule</a></li>
+          <li><a href="register.html">Register for the hackathon</a></li>
         </ul>
       </nav>
     </header>
 
-    <main>
+    <main id="main-content">
       <section>
         <h2>48-Hour Event Schedule</h2>
 
@@ -133,29 +135,30 @@
       <section>
         <h2>Event Video</h2>
 
-        <p>
-          Watch this short local video introduction to the CodeEthiopia
-          Hackathon.
-        </p>
+        <p>Watch a short local introduction to the CodeEthiopia Hackathon.</p>
 
         <video controls width="600">
           <source src="media/hackathon-intro.mp4" type="video/mp4" />
 
           Your browser does not support HTML video.
-          <a href="media/hackathon-intro.mp4"> Download the video </a>
+          <a href="media/hackathon-intro.mp4">
+            Download the CodeEthiopia introduction video
+          </a>
         </video>
       </section>
 
       <section>
         <h2>Event Audio</h2>
 
-        <p>Listen to the short CodeEthiopia event introduction.</p>
+        <p>Listen to a short introduction to the CodeEthiopia Hackathon.</p>
 
         <audio controls>
           <source src="media/hackathon-intro.mp3" type="audio/mpeg" />
 
           Your browser does not support HTML audio.
-          <a href="media/hackathon-intro.mp3"> Download the audio </a>
+          <a href="media/hackathon-intro.mp3">
+            Download the CodeEthiopia introduction audio
+          </a>
         </audio>
       </section>
 
@@ -168,7 +171,7 @@
 
         <iframe
           src="https://www.openstreetmap.org/export/embed.html?bbox=36.75%2C7.65%2C36.85%2C7.75&layer=mapnik"
-          title="Map showing the location area of Jimma, Ethiopia"
+          title="Map showing the Jimma, Ethiopia event location area"
           width="600"
           height="400"
         >
@@ -176,14 +179,13 @@
       </section>
 
       <section>
-        <h2>What Makes a Good Project?</h2>
+        <h2>Technology and Community</h2>
 
         <blockquote cite="https://www.un.org/en/academic-impact/technology">
           Technology can help communities solve problems and create
           opportunities when it is designed around real human needs.
+          <footer>Source: <cite>United Nations</cite></footer>
         </blockquote>
-
-        <p>— United Nations, technology and innovation resources</p>
       </section>
 
       <section>
@@ -199,14 +201,24 @@
 &lt;/a&gt;</code></pre>
 
         <p>
-          The example above is displayed as text instead of being interpreted as
-          an actual link.
+          The example is displayed as text instead of being interpreted as an
+          actual HTML link.
         </p>
       </section>
+
+      <p>
+        <a href="#top" aria-label="Back to top">
+          <span aria-hidden="true">↑</span>
+        </a>
+      </p>
     </main>
 
     <footer>
-      <p>&copy; 2027 CodeEthiopia Hackathon &mdash; Jimma, Ethiopia.</p>
+      <p>
+        &copy; 2027 CodeEthiopia Hackathon
+        <span aria-hidden="true">—</span>
+        Jimma, Ethiopia.
+      </p>
     </footer>
   </body>
 </html>

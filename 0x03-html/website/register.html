@@ -12,21 +12,23 @@
     <title>Register | CodeEthiopia Hackathon</title>
   </head>
 
-  <body>
+  <body id="top">
+    <a href="#main-content">Skip to main content</a>
+
     <header>
       <h1>Register for CodeEthiopia Hackathon</h1>
 
       <nav aria-label="Main navigation">
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="schedule.html">Schedule</a></li>
-          <li><a href="register.html">Register</a></li>
+          <li><a href="index.html">Return to the event home page</a></li>
+          <li><a href="about.html">About the hackathon</a></li>
+          <li><a href="schedule.html">View the event schedule</a></li>
+          <li><a href="register.html">Register for the hackathon</a></li>
         </ul>
       </nav>
     </header>
 
-    <main>
+    <main id="main-content">
       <section>
         <h2>Developer Registration</h2>
 
@@ -36,7 +38,6 @@
         </p>
 
         <form action="/submit" method="post">
-          <!-- Personal information -->
           <fieldset>
             <legend>Personal Information</legend>
 
@@ -75,7 +76,6 @@
             </p>
           </fieldset>
 
-          <!-- Developer information -->
           <fieldset>
             <legend>Developer Information</legend>
 
@@ -128,7 +128,6 @@
             </p>
           </fieldset>
 
-          <!-- Participation -->
           <fieldset>
             <legend>Participation</legend>
 
@@ -161,7 +160,6 @@
             </p>
           </fieldset>
 
-          <!-- Radio group -->
           <fieldset>
             <legend>Hackathon Participation Type</legend>
 
@@ -187,7 +185,6 @@
             </p>
           </fieldset>
 
-          <!-- Checkboxes -->
           <fieldset>
             <legend>Agreements</legend>
 
@@ -213,7 +210,6 @@
         </form>
       </section>
 
-      <!-- Search form -->
       <section>
         <h2>Search the Website</h2>
 
@@ -227,10 +223,20 @@
           </p>
         </form>
       </section>
+
+      <p>
+        <a href="#top" aria-label="Back to top">
+          <span aria-hidden="true">↑</span>
+        </a>
+      </p>
     </main>
 
     <footer>
-      <p>&copy; 2027 CodeEthiopia Hackathon &mdash; Jimma, Ethiopia.</p>
+      <p>
+        &copy; 2027 CodeEthiopia Hackathon
+        <span aria-hidden="true">—</span>
+        Jimma, Ethiopia.
+      </p>
     </footer>
   </body>
 </html>
