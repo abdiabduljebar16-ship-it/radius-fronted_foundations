@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Register as a developer for the CodeEthiopia Hackathon in Jimma, Ethiopia."
+    />
+    <title>Register | CodeEthiopia Hackathon</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Register for CodeEthiopia Hackathon</h1>
+      <nav aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="schedule.html">Schedule</a></li>
+          <li><a href="register.html">Register</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section>
+        <h2>Developer Registration</h2>
+        <p>
+          Complete the form below to register for the 48-hour CodeEthiopia
+          Hackathon.
+        </p>
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Personal Information</legend>
+            <p>
+              <label for="full-name">Full name:</label>
+              <input type="text" id="full-name" name="full_name" required />
+            </p>
+            <p>
+              <label for="email">Email address:</label>
+              <input type="email" id="email" name="email" required />
+            </p>
+            <p>
+              <label for="phone">Phone number:</label>
+              <input type="tel" id="phone" name="phone" required />
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Developer Information</legend>
+            <p>
+              <label for="experience">Years of coding experience:</label>
+              <select id="experience" name="experience" required>
+                <option value="">Select an option</option>
+                <option value="beginner">Less than 1 year</option>
+                <option value="junior">1–2 years</option>
+                <option value="intermediate">3–4 years</option>
+                <option value="advanced">5+ years</option>
+              </select>
+            </p>
+            <p>Primary development area:</p>
+            <p>
+              <input
+                type="radio"
+                id="frontend"
+                name="development_area"
+                value="frontend"
+                required
+              />
+              <label for="frontend">Frontend</label>
+            </p>
+            <p>
+              <input
+                type="radio"
+                id="backend"
+                name="development_area"
+                value="backend"
+              />
+              <label for="backend">Backend</label>
+            </p>
+            <p>
+              <input
+                type="radio"
+                id="fullstack"
+                name="development_area"
+                value="fullstack"
+              />
+              <label for="fullstack">Full Stack</label>
+            </p>
+          </fieldset>
+          <fieldset>
+            <legend>Participation</legend>
+            <p>
+              <label for="team">Team name:</label>
+              <input type="text" id="team" name="team" />
+            </p>
+            <p>
+              <label for="project-idea">Brief project idea:</label>
+              <textarea
+                id="project-idea"
+                name="project_idea"
+                rows="5"
+                cols="40"
+                required
+              ></textarea>
+            </p>
+            <p>
+              <input type="checkbox" id="agreement" name="agreement" required />
+              <label for="agreement">
+                I agree to follow the CodeEthiopia Hackathon rules.
+              </label>
+            </p>
+          </fieldset>
+          <p>
+            <button type="submit">Submit Registration</button>
+            <button type="reset">Clear Form</button>
+          </p>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <p>&copy; 2027 CodeEthiopia Hackathon &mdash; Jimma, Ethiopia.</p>
+    </footer>
+  </body>
+</html>
