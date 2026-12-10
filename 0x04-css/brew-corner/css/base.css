@@ -1,48 +1,48 @@
-
 * {
     box-sizing: border-box;
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #f5eee6;
-    color: #333;
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: var(--color-bg);
+    color: var(--color-text);
     margin: 0;
-    padding: 20px;
+    padding: var(--space-md);
 }
 
-.site-header {
-    background-color: #4b2e2b;
-    padding: 15px;
-    margin-bottom: 30px;
+.header {
+    background-color: var(--color-primary);
+    padding: var(--space-sm);
+    margin-bottom: var(--space-md);
 }
 
-.nav-link {
+.nav_link {
     display: inline-block;
-    padding: 10px 20px;
-    color: #ffffff;
+    padding: 0.8em 1.5em;
+    color: var(--color-bg);
+    text-transform: uppercase;
     text-decoration: none;
+    font-weight: 700;
+    letter-spacing: 1px;
 }
 
-#welcome {
-    color: #6f3e2e;
+.header_title {
+    color: var(--color-primary);
     text-align: center;
-    margin-bottom: 30px;
-}
-
-.menu-card {
-    background-color: #ffffff;
-    padding: 20px;
-    border: 2px solid #d6b89c;
-    margin: 20px 0;
-    border-radius: 8px;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 1px;
+    margin-bottom: var(--space-md);
 }
 
 p {
-    color: blue;
+    color: var(--color-text);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
 }
 
-.menu-card p {
-    color: #795548;
-    line-height: 1.6;
+.card p {
+    color: var(--color-text);
 }

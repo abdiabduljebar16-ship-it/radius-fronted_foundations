@@ -1,51 +1,67 @@
-
-/* Hero section */
 .hero {
     height: 200px;
-    background-color: hsl(25, 40%, 35%);
+    background-color: var(--color-primary);
     background-image: url("https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1200");
     background-size: cover;
     background-position: center;
     text-align: center;
-    padding: 40px 20px;
-    color: white;
-    margin-bottom: 30px;
+    padding: calc(var(--space-md) * 2) var(--space-md);
+    color: var(--color-bg);
+    margin-bottom: var(--space-md);
 }
 
-/* Navigation */
-.nav-link {
-    padding: 0.8em 1.5em;
+.hero h2 {
+    font-size: 1.8rem;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 1px;
 }
 
-/* Menu cards */
-.menu-card {
-    background-color: #fffaf5;
-    border: 2px solid rgb(214, 184, 156);
-    border-radius: 15px;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+.hero p {
+    color: var(--color-bg);
 }
 
-/* Menu card headings */
-.menu-card h2 {
+.card {
+    background-color: var(--color-bg);
+    padding: var(--space-md);
+    border: 2px solid var(--color-accent);
+    margin: var(--space-md) 0;
+    border-radius: var(--radius-md);
+    box-shadow: 0 4px 12px var(--color-accent);
+}
+
+.card-featured {
+    border: 2px solid var(--color-primary);
+}
+
+.card_title {
     font-size: 1.5rem;
-    color: saddlebrown;
+    font-weight: 700;
+    line-height: 1.4;
+    letter-spacing: 1px;
+    color: var(--color-primary);
 }
 
-/* Avatar */
 .avatar {
     width: 80px;
     height: 80px;
-    background-color: #c58b55;
+    background-color: var(--color-accent);
     border-radius: 50%;
-    margin-bottom: 15px;
+    margin-bottom: var(--space-sm);
 }
 
-/* Specials box */
 .specials {
     height: 120px;
-    border: 2px solid rgb(150, 110, 80);
+    border: 2px solid var(--color-accent);
     overflow: auto;
-    padding: 10px;
-    margin-top: 25px;
-    background-color: #fffaf5;
+    padding: var(--space-sm);
+    margin-top: var(--space-md);
+    background-color: var(--color-bg);
+}
+
+.specials h2 {
+    color: var(--color-primary);
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 1px;
 }
